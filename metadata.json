@@ -1,0 +1,6 @@
+{
+  "name": "Kuro & Oak",
+  "description": "Curated architectural home objects, lighting, tabletop acoustics, and everyday carry crafted in small batches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
